@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-07-11T00:00:00+01:00",
+  "title": "Design System: Le Cèdre",
+  "extensions": {
+    "colorMeta": {
+      "cedar-olive": { "role": "primary", "displayName": "Olive du Cèdre", "canonical": "oklch(51% 0.07 115)", "tonalRamp": ["#1A2113", "#2A3420", "#3D492D", "#52603A", "#6B784D", "#8F9A70", "#BBC2A4", "#E7EAD9"] },
+      "cedar-deep": { "role": "primary", "displayName": "Olive profond", "canonical": "oklch(30% 0.05 120)", "tonalRamp": ["#10150C", "#1A2113", "#2A3220", "#404A32", "#5E694D", "#879177", "#B7BEAA", "#E6E9DF"] },
+      "brass": { "role": "secondary", "displayName": "Laiton patiné", "canonical": "oklch(67% 0.08 82)", "tonalRamp": ["#2A210F", "#473819", "#665126", "#876C37", "#B39155", "#C9AD78", "#DDCBA5", "#F2EBDD"] },
+      "ember": { "role": "tertiary", "displayName": "Braise du mezze", "canonical": "oklch(52% 0.13 35)", "tonalRamp": ["#2A0F09", "#4A1C12", "#6D291C", "#913723", "#A9442D", "#C66C55", "#E3A391", "#F4DDD4"] },
+      "ivory": { "role": "neutral", "displayName": "Ivoire de table", "canonical": "oklch(96% 0.015 90)", "tonalRamp": ["#24231E", "#403E35", "#5E5B50", "#817D70", "#A7A296", "#CBC6BA", "#E8E4DA", "#F4F1E8"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Enseigne", "purpose": "Nom du lieu et grands titres courts." },
+      "body": { "displayName": "Conversation", "purpose": "Lecture rapide, informations pratiques et formulaires." }
+    },
+    "shadows": [
+      { "name": "nav-float", "value": "0 16px 40px rgba(27, 35, 21, 0.12)", "purpose": "Barre de navigation après défilement uniquement." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "Entrées et retours d'état." },
+      { "name": "press", "value": "140ms", "purpose": "Réponse tactile des actions." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Action principale de réservation ou d'appel.",
+      "html": "<button class=\"ds-btn-primary\">RÉSERVER UNE TABLE</button>",
+      "css": ".ds-btn-primary{background:#2A3220;color:#F4F1E8;padding:14px 24px;border:0;border-radius:6px;font:700 12px/1 Manrope,Arial,sans-serif;letter-spacing:.11em;transition:transform 140ms cubic-bezier(.23,1,.32,1),background-color 180ms ease}.ds-btn-primary:hover{background:#606B43}.ds-btn-primary:focus-visible{outline:3px solid #A9442D;outline-offset:3px}.ds-btn-primary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Action secondaire pour la carte ou l'itinéraire.",
+      "html": "<button class=\"ds-btn-secondary\">VOIR LA CARTE</button>",
+      "css": ".ds-btn-secondary{background:transparent;color:#2A3220;padding:13px 23px;border:1px solid #B39155;border-radius:6px;font:700 12px/1 Manrope,Arial,sans-serif;letter-spacing:.11em;transition:transform 140ms cubic-bezier(.23,1,.32,1),background-color 180ms ease}.ds-btn-secondary:hover{background:#F4F1E8}.ds-btn-secondary:focus-visible{outline:3px solid #A9442D;outline-offset:3px}.ds-btn-secondary:active{transform:scale(.98)}"
+    },
+    {
+      "name": "Reservation Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Champ de réservation étiqueté et lisible.",
+      "html": "<label class=\"ds-field\"><span>Nombre de personnes</span><input type=\"number\" min=\"1\" value=\"2\"></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:#171A14;font:700 12px/1.2 Manrope,Arial,sans-serif}.ds-field span{letter-spacing:.04em}.ds-field input{min-height:48px;padding:0 16px;border:1px solid #CEC6B6;border-radius:6px;background:#F4F1E8;color:#171A14;font:400 16px/1.4 Manrope,Arial,sans-serif}.ds-field input:focus-visible{outline:3px solid #A9442D;outline-offset:2px;border-color:#A9442D}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Navigation compacte avec priorité à la réservation.",
+      "html": "<nav class=\"ds-nav\"><strong>LE CÈDRE</strong><a href=\"#\">MENU</a><a class=\"ds-nav-action\" href=\"#\">RÉSERVER</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:24px;padding:14px 18px;background:#F4F1E8;color:#171A14;border-bottom:1px solid #CEC6B6;font:700 12px/1 Manrope,Arial,sans-serif;letter-spacing:.08em}.ds-nav strong{margin-right:auto;font:500 24px/1 Bodoni Moda,Georgia,serif;letter-spacing:-.02em}.ds-nav a{color:inherit;text-decoration:none}.ds-nav a:focus-visible{outline:3px solid #A9442D;outline-offset:4px}.ds-nav-action{padding:12px 16px;background:#2A3220;color:#F4F1E8!important;border-radius:6px}"
+    },
+    {
+      "name": "Dish Feature",
+      "kind": "card",
+      "refersTo": "dish-feature",
+      "description": "Présentation sobre d'un plat sans grille de cartes répétitive.",
+      "html": "<article class=\"ds-dish\"><p>À PARTAGER</p><h3>Mezzés libanais</h3><span>Une table généreuse, servie au centre.</span></article>",
+      "css": ".ds-dish{max-width:420px;padding:28px;background:#E8E2D4;color:#171A14;border-radius:10px}.ds-dish p{margin:0 0 20px;color:#606B43;font:700 12px/1 Manrope,Arial,sans-serif;letter-spacing:.11em}.ds-dish h3{margin:0 0 12px;font:500 36px/1 Bodoni Moda,Georgia,serif;letter-spacing:-.03em}.ds-dish span{font:400 16px/1.6 Manrope,Arial,sans-serif}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Hospitalité sous la canopée",
+    "overview": "Le Cèdre doit ressembler à un pavillon de réception ouvert sur un jardin, vu à l'heure où la lumière devient dorée. La mise en page emprunte ses proportions à la façade du restaurant: lignes architecturales, respirations franches, surfaces ivoire et détails métalliques fins. Le système refuse le luxe sombre cliché et le décor oriental chargé.",
+    "keyCharacteristics": ["Composition asymétrique, ample et stable.", "Palette engagée olive et ivoire.", "Photographies en grand format.", "Contrôles géométriques légèrement adoucis.", "Deux thèmes complets."],
+    "rules": [
+      { "name": "The Olive Commitment Rule", "body": "L'olive porte réellement la marque.", "section": "colors" },
+      { "name": "The Brass Line Rule", "body": "Le laiton apparaît en traits fins, jamais en halo.", "section": "colors" },
+      { "name": "The Signage Rule", "body": "Bodoni Moda parle comme une enseigne: peu de mots, beaucoup de présence.", "section": "typography" },
+      { "name": "The Architectural Depth Rule", "body": "Une ombre reste plus discrète qu'un filet de laiton.", "section": "elevation" }
+    ],
+    "dos": ["Montrer une photo réelle dans chaque premier écran important.", "Placer les actions concrètes dans les zones de décision.", "Vérifier les deux thèmes sur mobile et desktop."],
+    "donts": ["Ne pas utiliser le luxe sombre cliché.", "Ne pas construire un décor oriental chargé.", "Ne pas empiler des cartes identiques.", "Ne pas utiliser de verre décoratif, néons ou dégradés de texte."]
+  }
+}

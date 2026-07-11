@@ -1,0 +1,7 @@
+/mailsender/
+/tmp/
+/stitch-assets/
+.env
+.DS_Store
+Thumbs.db
+
